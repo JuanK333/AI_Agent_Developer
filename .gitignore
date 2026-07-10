@@ -1,5 +1,8 @@
-.env
+.env.claves
+.env.example
+env.example
 .ipynb_checkpoints/
 .venv/
 __pycache__/
 env/
+

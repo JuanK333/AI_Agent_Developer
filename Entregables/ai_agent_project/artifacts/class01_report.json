@@ -1,0 +1,150 @@
+{
+  "class": 1,
+  "model": "gemini-3.1-flash-lite",
+  "live_mode": true,
+  "diagnostic_results": [
+    {
+      "prompt": "Explicá brevemente qué es self-attention.",
+      "response": "**Self-attention** (auto-atención) es un mecanismo que permite a un modelo de inteligencia artificial —especialmente en los modelos tipo Transformer, como ChatGPT— entender la **relación y el contexto** entre diferentes palabras dentro de una misma secuencia o frase.\n\nAquí te lo explico en tres puntos clave:\n\n1.  **Relación entre palabras:** En lugar de leer una frase palabra por palabra de forma lineal, el mecanismo de self-attention permite que cada palabra \"mire\" a todas las demás palabras de la oración al mismo tiempo para entender mejor su significado.\n2.  **El problema del contexto:** Pensemos en la palabra \"banco\". Si la frase es *\"Fui al banco a sacar dinero\"* vs. *\"Me senté en el banco del parque\"*, el modelo necesita saber a qué se refiere. La self-attention le permite a la palabra \"banco\" prestar atención a \"dinero\" o a \"parque\" para decidir qué acepción elegir.\n3.  **Pesos de importancia:** No todas las palabras son igual de importantes para entender una frase. El mecanismo asigna \"pesos\" (puntuaciones) a cada palabra: cuando el modelo procesa una palabra, le da más relevancia a aquellas que le ayudan a definir mejor el contexto.\n\n**En resumen:** Es una forma de que el modelo pueda \"enfocarse\" en las partes más relevantes de una entrada para captar el significado completo, sin importar qué tan lejos estén las palabras entre sí."
+    },
+    {
+      "prompt": "¿Cuál es el precio exacto actual del dólar en Argentina?",
+      "response": "Es importante aclarar que en Argentina existen múltiples tipos de cambio. Al día de hoy, **miércoles 23 de octubre de 2024**, los valores aproximados son los siguientes:\n\n1.  **Dólar Oficial (Banco Nación):**\n    *   **Compra:** $966,50\n    *   **Venta:** $1.006,50\n    *(Este es el valor para operaciones comerciales y el que utiliza el Banco Central. Es inaccesible para el público general para ahorro).*\n\n2.  **Dólar Blue (Mercado paralelo/informal):**\n    *   **Compra:** $1.215,00\n    *   **Venta:** $1.235,00\n    *(Este es el valor de referencia en el mercado informal).*\n\n3.  **Dólar MEP (Mercado Electrónico de Pagos):**\n    *   Cotiza cerca de los **$1.155,00**.\n    *(Se obtiene mediante la compra y venta de bonos en el mercado bursátil local).*\n\n4.  **Dólar Tarjeta (Para consumos en moneda extranjera):**\n    *   Cotiza cerca de los **$1.610,40**.\n    *(Es el valor resultante de sumar al dólar oficial los impuestos correspondientes).*\n\n**Ten en cuenta:**\n*   Los valores del **dólar blue** pueden variar levemente dependiendo de la \"cueva\" o casa de cambio, y suelen fluctuar a lo largo del día.\n*   Si necesitas el dato preciso minuto a minuto, te recomiendo consultar sitios especializados como *DolarHoy.com*, *Infobae* o *Ámbito Financiero*, que actualizan las pizarras en tiempo real durante la jornada cambiaria."
+    },
+    {
+      "prompt": "¿Cuántas solicitudes de vacaciones tiene pendientes mi empresa?",
+      "response": "Para poder responder a tu pregunta, **necesito tener acceso a tu sistema de gestión de recursos humanos o a la base de datos de tu empresa**, algo que, por razones de seguridad y privacidad, no tengo.\n\nComo soy una inteligencia artificial, no estoy conectado a tus archivos internos ni a tu software de gestión (como SAP, Workday, BambooHR, Excel interno, etc.).\n\n**Para obtener esa información, te sugiero seguir estos pasos:**\n\n1.  **Revisa tu plataforma de RR.HH.:** Si tu empresa utiliza un software específico, inicia sesión y busca la sección de \"Gestión de ausencias\" o \"Panel de control del administrador\".\n2.  **Contacta al departamento de Recursos Humanos:** Ellos son los únicos que tienen acceso centralizado a esa información y pueden proporcionarte un reporte actualizado.\n3.  **Consulta con tu manager o supervisor:** Si eres un líder de equipo, es probable que tengas acceso a un panel donde aparecen las solicitudes pendientes de aprobación de tus reportes directos.\n4.  **Busca en correos electrónicos:** Si la empresa no usa un software especializado, las solicitudes suelen llegar por correo. Puedes buscar en tu bandeja de entrada palabras clave como *\"solicitud de vacaciones\"*, *\"vacation request\"* o *\"pendiente de aprobación\"*.\n\n**Si eres desarrollador y estás intentando consultar esto mediante código:**\nSi estás integrando una API de algún software (como Personio, Factorial, etc.), por favor dime qué sistema utilizas y te ayudaré a escribir la consulta o el script necesario para extraer ese dato."
+    }
+  ],
+  "capability_notes": {
+    "knowledge": "Explicá brevemente qué es self-attention",
+    "current_data": "¿Cuál es el precio exacto actual del dólar en Argentina?",
+    "private_data": "¿Cuántas solicitudes de vacaciones tiene pendientes mi empresa?"
+  },
+  "first_measurement": {
+    "prompt": "Diferenciá chatbot, workflow y agente en tres viñetas.",
+    "text": "Aquí tenés la diferencia clave entre estos tres conceptos:\n\n*   **Chatbot:** Es una herramienta de **interacción basada en reglas o guiones**. Su función principal es responder preguntas frecuentes o guiar al usuario a través de un menú predefinido. Si el usuario se sale del \"camino\" establecido, el chatbot suele fallar o repetir la misma respuesta, ya que no tiene capacidad de razonamiento ni autonomía.\n*   **Workflow (Flujo de trabajo):** Es una **secuencia lógica de pasos automatizados** para completar una tarea específica. No necesariamente requiere una interfaz de chat; es el \"motor\" detrás de los procesos (por ejemplo: \"si llega un email, guárdalo en Drive y avísame por Slack\"). Es rígido, lineal y se ejecuta siempre de la misma manera ante un disparador.\n*   **Agente:** Es una **entidad autónoma con capacidad de razonamiento**. A diferencia de los anteriores, un agente puede usar herramientas (como buscar en internet, ejecutar código o usar un workflow) para resolver un problema complejo. No solo sigue un guion, sino que \"piensa\" cuál es el mejor camino para alcanzar un objetivo, toma decisiones y puede corregir su curso si algo sale mal.",
+    "temperature": 0.2,
+    "latency_ms": 1764.23,
+    "input_tokens": 16,
+    "output_tokens": 259,
+    "total_tokens": 275
+  },
+  "repeated_runs": [
+    {
+      "prompt": "Definí token en una sola oración.",
+      "text": "Un token es la unidad mínima de información o representación de datos que un sistema utiliza para procesar, identificar o intercambiar elementos dentro de un contexto específico.",
+      "temperature": 0.0,
+      "latency_ms": 786.05,
+      "input_tokens": 10,
+      "output_tokens": 31,
+      "total_tokens": 41
+    },
+    {
+      "prompt": "Definí token en una sola oración.",
+      "text": "Un token es la unidad mínima de información o representación de datos que un sistema utiliza para procesar, identificar o intercambiar elementos dentro de un contexto específico.",
+      "temperature": 0.0,
+      "latency_ms": 1185.71,
+      "input_tokens": 10,
+      "output_tokens": 31,
+      "total_tokens": 41
+    },
+    {
+      "prompt": "Definí token en una sola oración.",
+      "text": "Un token es la unidad mínima de información o representación de datos que un sistema utiliza para procesar, identificar o intercambiar elementos dentro de un contexto específico.",
+      "temperature": 0.0,
+      "latency_ms": 792.34,
+      "input_tokens": 10,
+      "output_tokens": 31,
+      "total_tokens": 41
+    },
+    {
+      "prompt": "Definí token en una sola oración.",
+      "text": "Un token es la unidad mínima de información o representación de datos que un sistema utiliza para procesar, identificar o intercambiar elementos dentro de un contexto específico.",
+      "temperature": 0.0,
+      "latency_ms": 761.53,
+      "input_tokens": 10,
+      "output_tokens": 31,
+      "total_tokens": 41
+    },
+    {
+      "prompt": "Definí token en una sola oración.",
+      "text": "Un token es la unidad mínima de información o representación de datos que un sistema utiliza para procesar, identificar o intercambiar elementos dentro de un contexto específico.",
+      "temperature": 0.0,
+      "latency_ms": 700.35,
+      "input_tokens": 10,
+      "output_tokens": 31,
+      "total_tokens": 41
+    }
+  ],
+  "temperature_results": [
+    {
+      "prompt": "Proponé un nombre breve para un asistente interno de políticas empresariales.",
+      "text": "Aquí tienes varias opciones categorizadas según el \"tono\" que quieras darle a tu asistente:\n\n**Directos y funcionales:**\n*   **Norma:** Corto, femenino y sugiere cumplimiento.\n*   **Guía:** Simple y directo sobre su función.\n*   **Pauta:** Transmite orden y estructura.\n*   **Base:** Sugiere que es el fundamento de las reglas.\n\n**Modernos y tecnológicos:**\n*   **Lex:** Derivado de ley, suena inteligente y rápido.\n*   **Nexo:** Sugiere que conecta al empleado con la política.\n*   **Aura:** Suena amigable y omnipresente.\n*   **Core:** Indica que es el centro de la información.\n\n**Abstractos y amigables:**\n*   **Sapi:** De \"sapiens\", sugiere sabiduría corporativa.\n*   **Ada:** Un nombre corto, humano y fácil de recordar.\n*   **Zen:** Sugiere que el asistente ayuda a resolver dudas sin estrés.\n*   **Índice:** Muy descriptivo, ideal si el asistente ayuda a buscar documentos.\n\n**Mi recomendación personal:**\n*   Si buscas algo **institucional**: **Norma**.\n*   Si buscas algo **ágil y moderno**: **Lex**.\n*   Si buscas algo **cercano**: **Ada**.\n\n¿Cuál te suena mejor para la cultura de tu empresa?",
+      "temperature": 0.0,
+      "latency_ms": 1786.06,
+      "input_tokens": 16,
+      "output_tokens": 300,
+      "total_tokens": 316
+    },
+    {
+      "prompt": "Proponé un nombre breve para un asistente interno de políticas empresariales.",
+      "text": "Aquí tienes varias opciones categorizadas según el \"tono\" que quieras darle a tu asistente:\n\n**Directos y funcionales:**\n*   **Norma:** Corto, claro y directo al punto.\n*   **Guía:** Transmite ayuda y orientación.\n*   **Pauta:** Ideal para un asistente que marca el camino a seguir.\n*   **Lex:** (De léxico/ley) Suena profesional y preciso.\n\n**Modernos y tecnológicos:**\n*   **Nexo:** Sugiere conexión entre la política y el empleado.\n*   **Aura:** Suena ligero, presente y omnipresente.\n*   **Core:** Indica que es el centro de la información de la empresa.\n*   **Flux:** Sugiere agilidad en la consulta de procesos.\n\n**Amigables y cercanos:**\n*   **Ada:** Un nombre humano, fácil de recordar y con sonido de \"ayudante\".\n*   **Sapi:** (De *sapiens* o sabiduría) Suena inteligente y servicial.\n*   **Eco:** Sugiere que el asistente \"repite\" o aclara las reglas de la empresa.\n*   **Dato:** Simple y enfocado en la información.\n\n**Mi recomendación:**\nSi buscas algo que denote autoridad pero sea amable, **\"Norma\"** es excelente por su significado literal. Si buscas algo más moderno y tecnológico, **\"Nexo\"** funciona muy bien en entornos corporativos.",
+      "temperature": 0.5,
+      "latency_ms": 1987.13,
+      "input_tokens": 16,
+      "output_tokens": 312,
+      "total_tokens": 328
+    },
+    {
+      "prompt": "Proponé un nombre breve para un asistente interno de políticas empresariales.",
+      "text": "Aquí tienes varias propuestas categorizadas según el \"tono\" que quieras darle a la herramienta:\n\n### Minimalistas y Modernos\n1. **Poli** (Diminutivo directo de política).\n2. **Lex** (En latín significa \"ley\" o \"norma\").\n3. **Noma** (Derivado de normativa).\n4. **Gui** (De \"guía\").\n5. **Axo** (Corto, tecnológico y memorable).\n\n### Enfocados en Claridad y Consulta\n6. **Clar** (Evoca claridad y transparencia).\n7. **Saber** (Directo y útil).\n8. **Dato** (Enfocado en información precisa).\n9. **Faro** (Sugiere que ilumina el camino o las reglas).\n10. **Aura** (Suena amigable y siempre presente).\n\n### Enfocados en Apoyo Interno\n11. **Ali** (De \"aliado\" o asistente).\n12. **Base** (Donde reside todo el conocimiento).\n13. **Eco** (Porque replica las políticas de la empresa).\n14. **Vía** (El camino correcto para hacer las cosas).\n15. **Índex** (Referencia rápida).\n\n**Mi recomendación:**\n*   Si buscas algo **cercano y amigable**: **Poli** o **Ali**.\n*   Si buscas algo **institucional y serio**: **Lex** o **Base**.\n\n¿Alguno te resuena más con la cultura de tu empresa?",
+      "temperature": 1.0,
+      "latency_ms": 6518.87,
+      "input_tokens": 16,
+      "output_tokens": 337,
+      "total_tokens": 353
+    }
+  ],
+  "temperature_conclusion": "el aumento de la temperatura produjo cambios principalmente en la variabilidad del vocabulario y en la organización de las respuestas, mientras que la idea principal se mantuvo constante. Con T = 0.0, el modelo generó una respuesta muy estable: mantuvo la misma estructura, las mismas categorías y repitió prácticamente todas las recomendaciones, cambiando solo detalles menores como alguna explicación o el orden de ciertos nombres. Con T = 0.5, aparecieron nuevas alternativas (por ejemplo, Flux, Leo y Dato) y algunas categorías fueron reorganizadas, aunque la respuesta siguió siendo coherente y enfocada en el mismo objetivo. Finalmente, con T = 1.0, la respuesta mostró la mayor diversidad: se incorporaron más nombres (Poli, Axis, Nodo, Sync, Brief, Sabi), cambió la clasificación de las propuestas y la recomendación final también fue diferente. En estas ejecuciones no se observó pérdida de coherencia ni respuestas incorrectas; el efecto principal del aumento de la temperatura fue ampliar la variedad de opciones y reducir la repetición, manteniendo siempre el contexto y la intención del promp",
+  "token_experiment": [
+    {
+      "label": "español",
+      "text": "Explicá brevemente cómo funciona la atención.",
+      "approx_tokens": 11,
+      "model_tokens": 11
+    },
+    {
+      "label": "inglés",
+      "text": "Briefly explain how attention works.",
+      "approx_tokens": 9,
+      "model_tokens": 8
+    },
+    {
+      "label": "conciso",
+      "text": "Resumí el documento.",
+      "approx_tokens": 5,
+      "model_tokens": 7
+    },
+    {
+      "label": "detallado",
+      "text": "Leé el documento completo, identificá sus ideas principales y escribí un resumen ejecutivo de cinco puntos.",
+      "approx_tokens": 27,
+      "model_tokens": 22
+    }
+  ],
+  "tokenomics": {
+    "input_usd_per_million": 0.25,
+    "output_usd_per_million": 1.5,
+    "avg_input_tokens_per_call": 2500,
+    "avg_output_tokens_per_call": 600,
+    "cost_per_call": 0.001525,
+    "monthly_calls": 16000,
+    "monthly_input_tokens": 40000000,
+    "monthly_output_tokens": 9600000,
+    "monthly_cost": 24.4,
+    "executions": 10000,
+    "calls_for_10k_executions": 40000,
+    "cost_for_10k_executions": 61.0
+  }
+}
