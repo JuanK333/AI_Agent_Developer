@@ -1,0 +1,1 @@
+{"event_id": "68c90874-036c-4212-aa87-6d02830d5416", "run_id": "run-demo", "session_id": "session-demo", "event": "run.started", "timestamp": "2026-08-08T13:40:04.934486+00:00", "payload": {"provider": "fake", "model": "fake:gemini-3.1-flash-lite"}}
