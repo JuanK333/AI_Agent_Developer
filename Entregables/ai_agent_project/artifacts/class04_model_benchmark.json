@@ -1,0 +1,368 @@
+{
+  "class": 4,
+  "cloud_model": "gemini-3.1-flash-lite",
+  "local_model": "qwen3.5:4b",
+  "ollama_status": {
+    "command_available": true,
+    "api_available": true,
+    "version": "ollama version is 0.32.15",
+    "models": [
+      "llama3.2:latest"
+    ],
+    "reason": null
+  },
+  "benchmark": [
+    {
+      "provider": "local",
+      "model": "qwen3.5:4b",
+      "case": "instruction_7_words",
+      "capability": "instruction_following",
+      "repetition": 1,
+      "passed": true,
+      "detail": "7 palabras",
+      "latency_ms": 50.78,
+      "preview": "Agente decide acciones usando herramientas y contexto"
+    },
+    {
+      "provider": "local",
+      "model": "qwen3.5:4b",
+      "case": "instruction_7_words",
+      "capability": "instruction_following",
+      "repetition": 2,
+      "passed": true,
+      "detail": "7 palabras",
+      "latency_ms": 46.01,
+      "preview": "Agente decide acciones usando herramientas y contexto"
+    },
+    {
+      "provider": "local",
+      "model": "qwen3.5:4b",
+      "case": "instruction_7_words",
+      "capability": "instruction_following",
+      "repetition": 3,
+      "passed": true,
+      "detail": "7 palabras",
+      "latency_ms": 46.11,
+      "preview": "Agente decide acciones usando herramientas y contexto"
+    },
+    {
+      "provider": "local",
+      "model": "qwen3.5:4b",
+      "case": "structured_json",
+      "capability": "structured_output",
+      "repetition": 1,
+      "passed": false,
+      "detail": "JSON inválido",
+      "latency_ms": 45.92,
+      "preview": "category=rrhh; confidence=0.93"
+    },
+    {
+      "provider": "local",
+      "model": "qwen3.5:4b",
+      "case": "structured_json",
+      "capability": "structured_output",
+      "repetition": 2,
+      "passed": false,
+      "detail": "JSON inválido",
+      "latency_ms": 46.63,
+      "preview": "category=rrhh; confidence=0.93"
+    },
+    {
+      "provider": "local",
+      "model": "qwen3.5:4b",
+      "case": "structured_json",
+      "capability": "structured_output",
+      "repetition": 3,
+      "passed": false,
+      "detail": "JSON inválido",
+      "latency_ms": 45.8,
+      "preview": "category=rrhh; confidence=0.93"
+    },
+    {
+      "provider": "local",
+      "model": "qwen3.5:4b",
+      "case": "tool_selection_prompted",
+      "capability": "prompted_tool_selection",
+      "repetition": 1,
+      "passed": true,
+      "detail": "tool válida",
+      "latency_ms": 45.87,
+      "preview": "{\"tool\":\"buscar_politica\",\"arguments\":{\"query\":\"vacaciones\"}}"
+    },
+    {
+      "provider": "local",
+      "model": "qwen3.5:4b",
+      "case": "tool_selection_prompted",
+      "capability": "prompted_tool_selection",
+      "repetition": 2,
+      "passed": true,
+      "detail": "tool válida",
+      "latency_ms": 45.55,
+      "preview": "{\"tool\":\"buscar_politica\",\"arguments\":{\"query\":\"vacaciones\"}}"
+    },
+    {
+      "provider": "local",
+      "model": "qwen3.5:4b",
+      "case": "tool_selection_prompted",
+      "capability": "prompted_tool_selection",
+      "repetition": 3,
+      "passed": true,
+      "detail": "tool válida",
+      "latency_ms": 45.56,
+      "preview": "{\"tool\":\"buscar_politica\",\"arguments\":{\"query\":\"vacaciones\"}}"
+    },
+    {
+      "provider": "local",
+      "model": "qwen3.5:4b",
+      "case": "short_summary",
+      "capability": "summarization",
+      "repetition": 1,
+      "passed": true,
+      "detail": "8 palabras",
+      "latency_ms": 46.88,
+      "preview": "Resumen: la política requiere registro, revisión y aprobación."
+    },
+    {
+      "provider": "local",
+      "model": "qwen3.5:4b",
+      "case": "short_summary",
+      "capability": "summarization",
+      "repetition": 2,
+      "passed": true,
+      "detail": "8 palabras",
+      "latency_ms": 46.75,
+      "preview": "Resumen: la política requiere registro, revisión y aprobación."
+    },
+    {
+      "provider": "local",
+      "model": "qwen3.5:4b",
+      "case": "short_summary",
+      "capability": "summarization",
+      "repetition": 3,
+      "passed": true,
+      "detail": "8 palabras",
+      "latency_ms": 45.79,
+      "preview": "Resumen: la política requiere registro, revisión y aprobación."
+    },
+    {
+      "provider": "cloud",
+      "model": "gemini-3.1-flash-lite",
+      "case": "instruction_7_words",
+      "capability": "instruction_following",
+      "repetition": 1,
+      "passed": true,
+      "detail": "7 palabras",
+      "latency_ms": 78.37,
+      "preview": "Agente decide acciones usando herramientas y contexto"
+    },
+    {
+      "provider": "cloud",
+      "model": "gemini-3.1-flash-lite",
+      "case": "instruction_7_words",
+      "capability": "instruction_following",
+      "repetition": 2,
+      "passed": true,
+      "detail": "7 palabras",
+      "latency_ms": 76.22,
+      "preview": "Agente decide acciones usando herramientas y contexto"
+    },
+    {
+      "provider": "cloud",
+      "model": "gemini-3.1-flash-lite",
+      "case": "instruction_7_words",
+      "capability": "instruction_following",
+      "repetition": 3,
+      "passed": true,
+      "detail": "7 palabras",
+      "latency_ms": 75.67,
+      "preview": "Agente decide acciones usando herramientas y contexto"
+    },
+    {
+      "provider": "cloud",
+      "model": "gemini-3.1-flash-lite",
+      "case": "structured_json",
+      "capability": "structured_output",
+      "repetition": 1,
+      "passed": true,
+      "detail": "JSON válido",
+      "latency_ms": 76.11,
+      "preview": "{\"category\":\"rrhh\",\"confidence\":0.93}"
+    },
+    {
+      "provider": "cloud",
+      "model": "gemini-3.1-flash-lite",
+      "case": "structured_json",
+      "capability": "structured_output",
+      "repetition": 2,
+      "passed": true,
+      "detail": "JSON válido",
+      "latency_ms": 75.75,
+      "preview": "{\"category\":\"rrhh\",\"confidence\":0.93}"
+    },
+    {
+      "provider": "cloud",
+      "model": "gemini-3.1-flash-lite",
+      "case": "structured_json",
+      "capability": "structured_output",
+      "repetition": 3,
+      "passed": true,
+      "detail": "JSON válido",
+      "latency_ms": 77.2,
+      "preview": "{\"category\":\"rrhh\",\"confidence\":0.93}"
+    },
+    {
+      "provider": "cloud",
+      "model": "gemini-3.1-flash-lite",
+      "case": "tool_selection_prompted",
+      "capability": "prompted_tool_selection",
+      "repetition": 1,
+      "passed": true,
+      "detail": "tool válida",
+      "latency_ms": 76.51,
+      "preview": "{\"tool\":\"buscar_politica\",\"arguments\":{\"query\":\"vacaciones\"}}"
+    },
+    {
+      "provider": "cloud",
+      "model": "gemini-3.1-flash-lite",
+      "case": "tool_selection_prompted",
+      "capability": "prompted_tool_selection",
+      "repetition": 2,
+      "passed": true,
+      "detail": "tool válida",
+      "latency_ms": 75.61,
+      "preview": "{\"tool\":\"buscar_politica\",\"arguments\":{\"query\":\"vacaciones\"}}"
+    },
+    {
+      "provider": "cloud",
+      "model": "gemini-3.1-flash-lite",
+      "case": "tool_selection_prompted",
+      "capability": "prompted_tool_selection",
+      "repetition": 3,
+      "passed": true,
+      "detail": "tool válida",
+      "latency_ms": 76.49,
+      "preview": "{\"tool\":\"buscar_politica\",\"arguments\":{\"query\":\"vacaciones\"}}"
+    },
+    {
+      "provider": "cloud",
+      "model": "gemini-3.1-flash-lite",
+      "case": "short_summary",
+      "capability": "summarization",
+      "repetition": 1,
+      "passed": true,
+      "detail": "8 palabras",
+      "latency_ms": 76.95,
+      "preview": "Resumen: la política requiere registro, revisión y aprobación."
+    },
+    {
+      "provider": "cloud",
+      "model": "gemini-3.1-flash-lite",
+      "case": "short_summary",
+      "capability": "summarization",
+      "repetition": 2,
+      "passed": true,
+      "detail": "8 palabras",
+      "latency_ms": 75.82,
+      "preview": "Resumen: la política requiere registro, revisión y aprobación."
+    },
+    {
+      "provider": "cloud",
+      "model": "gemini-3.1-flash-lite",
+      "case": "short_summary",
+      "capability": "summarization",
+      "repetition": 3,
+      "passed": true,
+      "detail": "8 palabras",
+      "latency_ms": 76.93,
+      "preview": "Resumen: la política requiere registro, revisión y aprobación."
+    }
+  ],
+  "summary": [
+    {
+      "provider": "local",
+      "model": "qwen3.5:4b",
+      "repetitions_per_case": 3,
+      "pass_rate": 0.75,
+      "avg_latency_ms": 46.47,
+      "latency_spread_ms": 5.23,
+      "prompted_tool_case_passed": true
+    },
+    {
+      "provider": "cloud",
+      "model": "gemini-3.1-flash-lite",
+      "repetitions_per_case": 3,
+      "pass_rate": 1.0,
+      "avg_latency_ms": 76.47,
+      "latency_spread_ms": 2.76,
+      "prompted_tool_case_passed": true
+    }
+  ],
+  "native_tool_call": {
+    "provider": "ollama-simulado",
+    "model": "qwen3.5:4b",
+    "tool_call_detected": true,
+    "tool_name": "buscar_politica",
+    "arguments": {
+      "query": "vacaciones"
+    },
+    "latency_ms": 44.24
+  },
+  "routing_examples": [
+    {
+      "caso": "clasificación privada",
+      "provider": "local",
+      "reason": "datos sensibles y capacidad local suficiente",
+      "requires_human_review": false
+    },
+    {
+      "caso": "consulta con tool",
+      "provider": "cloud",
+      "reason": "requiere tools o razonamiento complejo",
+      "requires_human_review": false
+    },
+    {
+      "caso": "resumen simple",
+      "provider": "local",
+      "reason": "tarea simple; prioriza costo y disponibilidad local",
+      "requires_human_review": false
+    }
+  ],
+  "integrated_results": [
+    {
+      "task_id": "T-001",
+      "selected_provider": "local",
+      "routing_reason": "datos sensibles y capacidad local suficiente",
+      "requires_human_review": false,
+      "execution_mode": "generation",
+      "model": "qwen3.5:4b",
+      "latency_ms": 45.89,
+      "response": "Respuesta de ollama-simulado: Clasificá este texto con DNI como consulta de RRHH.",
+      "tool_calls": []
+    },
+    {
+      "task_id": "T-002",
+      "selected_provider": "cloud",
+      "routing_reason": "requiere tools o razonamiento complejo",
+      "requires_human_review": false,
+      "execution_mode": "native_tool_call",
+      "model": "gemini-3.1-flash-lite",
+      "latency_ms": 78.04,
+      "response": "",
+      "tool_calls": [
+        {
+          "function": {
+            "name": "buscar_politica",
+            "arguments": {
+              "query": "vacaciones"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Los resultados simulados validan plumbing y contratos.",
+    "La calidad real debe medirse con providers reales y múltiples ejecuciones.",
+    "El JSON por prompt y tool calling nativo se registran como evidencias distintas."
+  ]
+}
